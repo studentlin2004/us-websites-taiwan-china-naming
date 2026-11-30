@@ -9,9 +9,10 @@ After multiple targeted web searches (including `site:.gov`, `site:.edu`, `site:
 - "Taiwan province of China"
 - "Taiwan, Province of China"
 - "Taiwan is a province of China"
+- "Taiwan (China)"
 - Related Chinese terms: "台灣，中國一省", "台灣，中國", "台灣是中國的一省"
 
-**No current US government (.gov), major university (.edu), or prominent organization websites were found actively referring to Taiwan as "Taiwan, China" or as a province of China in their own voice.**
+**No current US government (.gov), major university (.edu), or prominent US organization websites were found actively referring to Taiwan as "Taiwan, China" or as a province of China in their own voice.**
 
 US official practice consistently uses "Taiwan" (or occasionally "Republic of China (Taiwan)" in historical contexts) and treats Taiwan separately under the Taiwan Relations Act and the US One China Policy.
 
@@ -29,6 +30,10 @@ US official practice consistently uses "Taiwan" (or occasionally "Republic of Ch
 
 - In March 2020, during the early COVID-19 pandemic, Johns Hopkins University's CSSE COVID-19 dashboard briefly listed Taiwan under a designation such as "Taipei and environs, China". After formal protests from Taiwan's Ministry of Foreign Affairs and public criticism, the university corrected the entry back to "Taiwan" and stated it would follow US State Department naming conventions. (Coverage: Reuters, March 11–12, 2020.)
 - Occasional third-party ranking or data sites (not official US government or major university pages) have used ISO-style "Taiwan, Province of China" labels; these are typically corrected after complaints.
+
+### Noted International / Non-US Sites (widely used by US audiences)
+
+- **Mastersportal.com / Studyportals** (Netherlands-based educational portal): Consistently labels Taiwan as "Taiwan (China)" in rankings, program listings, and location descriptions (e.g., "Taipei, Taiwan (China)"). The site personalizes content for US students. This follows a common international data convention rather than US policy.
 
 ### Current Status (as of late 2026)
 

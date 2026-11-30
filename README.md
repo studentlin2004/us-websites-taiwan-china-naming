@@ -2,6 +2,8 @@
 
 更新日期：2026-11-30
 
+網站程式在 [taiwan-name-watch](https://github.com/studentlin2004/taiwan-name-watch)。給其他 AI 的共同規則在 [AGENTS.md](AGENTS.md)。
+
 先讀這三份，再看下面的美國搜尋紀錄。
 
 | 檔案 | 用途 |

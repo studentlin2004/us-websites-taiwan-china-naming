@@ -20,6 +20,7 @@
 | 代碼 | Alpha-2 `TW`；Alpha-3 `TWN`；數字碼 `158` |
 | 獨立欄 | 公開瀏覽頁標示 Independent: No |
 | 頁面 | <https://www.iso.org/obp/ui/#iso:code:3166:TW> |
+| 核實日 | 2026-11-30，公開瀏覽頁標題為 `TW - Taiwan (Province of China)`，並於 `CN` 頁面確認一級行政區仍列 `CN-TW`（`Taiwan Sheng`） |
 | 為什麼重要 | 軟體、地圖、學校下拉選單、統計資料庫常直接套用這個名稱 |
 | ISO 自己的說法 | 名稱來自聯合國來源，ISO 主張自己保持政治中立。參見 ISO 3166 FAQ 歷史頁面 |
 | 你能做的 | 截圖後送外交部，請求透過友邦與 ISO 3166 維護機構持續推動 |
@@ -31,11 +32,11 @@
 
 | 項目 | 內容 |
 |------|------|
-| 使用名稱 | `Taiwan (China)` |
-| 看到的位置 | 頁面標題、大標題、城市欄（例如 Taipei, Taiwan (China)；Taichung, Taiwan (China) |
+| 使用名稱 | `Taiwan (China)`（對非台灣國籍訪客顯示） |
+| 看到的位置 | 非台灣訪客視角下的頁面標題、大標題、麵包屑、簡介、Location 篩選欄與城市欄（例如 `Taichung, Taiwan (China)`；`Taipei, Taiwan (China)`；`Taoyuan City, Taiwan (China)`；`Tainan, Taiwan (China)`） |
 | 直接連結 | <https://www.mastersportal.com/search/master/taiwan> |
-| 核實日 | 2026-11-30，頁面仍在線，標題為「Master's degrees in Taiwan (China)」 |
-| 你能做的 | 用 [TEMPLATES.md](TEMPLATES.md) 寄信，要求改為 `Taiwan` |
+| 核實日 | 2026-11-30。台灣連線預設套用 `Personalised for students from Taiwan` 時顯示為 `240 Master's degrees in Taiwan` 與 `Taichung, Taiwan`；但將國籍切為非台灣（實測 `Netherlands`）後，標題即變為 `240 Master's degrees in Taiwan (China)`，城市欄亦變為 `Taichung, Taiwan (China)` 等 |
+| 你能做的 | 在台灣開啟時先將 `Personalised for students from` 切為外國國籍截圖，再用 [TEMPLATES.md](TEMPLATES.md) 寄信，要求對所有訪客統一改為 `Taiwan` |
 | 備註 | 這是民間留學平台，不是荷蘭政府網站 |
 
 ## B. 文獻記載，送出前要再打開確認

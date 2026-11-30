@@ -1,8 +1,17 @@
-# US Websites Referring to Taiwan as "Taiwan, China"
+# US Websites Referring to Taiwan as "Taiwan, China" or Similar Terms
 
 ## Summary of Search Findings
 
-After multiple targeted web searches (including `site:.gov`, `site:.edu`, `site:.org`, and general US contexts for the exact phrase "Taiwan, China"), **no current US government (.gov), major university (.edu), or prominent organization websites were found actively referring to Taiwan as "Taiwan, China"**.
+After multiple targeted web searches (including `site:.gov`, `site:.edu`, `site:.org`, and general US contexts) for the phrases:
+
+- "Taiwan, China"
+- "Taiwan, a province of China"
+- "Taiwan province of China"
+- "Taiwan, Province of China"
+- "Taiwan is a province of China"
+- Related Chinese terms: "台灣，中國一省", "台灣，中國", "台灣是中國的一省"
+
+**No current US government (.gov), major university (.edu), or prominent organization websites were found actively referring to Taiwan as "Taiwan, China" or as a province of China in their own voice.**
 
 US official practice consistently uses "Taiwan" (or occasionally "Republic of China (Taiwan)" in historical contexts) and treats Taiwan separately under the Taiwan Relations Act and the US One China Policy.
 
@@ -12,11 +21,14 @@ US official practice consistently uses "Taiwan" (or occasionally "Republic of Ch
 - Official US government documents and agencies (US Department of State, USCIS, etc.) systematically avoid "Taiwan, China", "Taiwan, PRC", "Taiwan, ROC", etc.
   - USCIS Policy Manual (Volume 12) specifies that the country of birth for applicants born in Taiwan is listed as "Taiwan". It explicitly does not use "Taiwan, China", "Taiwan, PRC", "Taiwan, Republic of China", or "Taiwan, ROC".
 - Recent proposed bills (e.g., H.R. 2113 "America Supports Taiwan Act" introduced in 2025, and the earlier TITLE Act) focus on requiring federal agencies to use the term "Taiwan" instead of "Chinese Taipei", with limited exceptions for historical context or international organization requirements. These bills do not ban the phrase "Taiwan, China".
+- NDAA-related amendments have restricted certain US government agencies (e.g., DoD, State Department) from using maps that depict Taiwan as part of China.
 - The Taiwan Relations Act (Public Law 96-8, 1979) treats Taiwan as a separate entity for purposes of US law and maintains the legal basis for unofficial relations.
+- In the three Joint Communiqués, the US "acknowledges" (but does not endorse or agree with) the Chinese position that there is one China and Taiwan is part of China.
 
-### Historical Incident
+### Historical Incidents
 
 - In March 2020, during the early COVID-19 pandemic, Johns Hopkins University's CSSE COVID-19 dashboard briefly listed Taiwan under a designation such as "Taipei and environs, China". After formal protests from Taiwan's Ministry of Foreign Affairs and public criticism, the university corrected the entry back to "Taiwan" and stated it would follow US State Department naming conventions. (Coverage: Reuters, March 11–12, 2020.)
+- Occasional third-party ranking or data sites (not official US government or major university pages) have used ISO-style "Taiwan, Province of China" labels; these are typically corrected after complaints.
 
 ### Current Status (as of late 2026)
 

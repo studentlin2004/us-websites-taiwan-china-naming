@@ -1,3 +1,19 @@
+# 台灣名稱標註：檢索紀錄與操作清單
+
+更新日期：2026-11-30
+
+先讀這三份，再看下面的美國搜尋紀錄。
+
+| 檔案 | 用途 |
+|------|------|
+| [ACTION.md](ACTION.md) | 今天做什麼、本週做什麼、勾選清單 |
+| [INVENTORY.md](INVENTORY.md) | 清冊。分「已核實」「文獻記載」「歷史案例」 |
+| [TEMPLATES.md](TEMPLATES.md) | 給 Mastersportal、外交部、航空公司的文本 |
+
+目前能直接處理的只有兩條：ISO 3166 的 `Taiwan, Province of China`，以及 Mastersportal 的 `Taiwan (China)`。其他條目要先打開原頁面截圖，再決定要不要寄。
+
+---
+
 # US Websites Referring to Taiwan as "Taiwan, China" or Similar Terms
 
 ## Summary of Search Findings
@@ -33,7 +49,7 @@ US official practice consistently uses "Taiwan" (or occasionally "Republic of Ch
 
 ### Noted International / Non-US Sites (widely used by US audiences)
 
-- **Mastersportal.com / Studyportals** (Netherlands-based educational portal): Consistently labels Taiwan as "Taiwan (China)" in rankings, program listings, and location descriptions (e.g., "Taipei, Taiwan (China)"). The site personalizes content for US students. This follows a common international data convention rather than US policy.
+- **Mastersportal.com / Studyportals** (Netherlands-based educational portal): Consistently labels Taiwan as "Taiwan (China)" in rankings, program listings, and location descriptions (e.g., "Taipei, Taiwan (China)"). The site personalizes content for US students. This follows a common international data convention rather than US policy. Re-checked on 2026-11-30; the public search page still uses this label. See [INVENTORY.md](INVENTORY.md).
 
 ### Current Status (as of late 2026)
 
@@ -43,4 +59,4 @@ This repository documents the search results and policy context. It is not an ex
 
 ---
 
-*Compiled from public web searches and official US government sources (State Department, Congress.gov, USCIS, Taiwan Relations Act).*
+*Compiled from public web searches and official US government sources (State Department, Congress.gov, USCIS, Taiwan Relations Act). Non-US inventory added 2026-11-30.*

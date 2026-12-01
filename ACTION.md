@@ -9,7 +9,7 @@
 | 順序 | 做什麼 | 完成標準 | 不要做 |
 |------|--------|----------|--------|
 | 1 | 打開 [Mastersportal 台灣頁](https://www.mastersportal.com/search/master/taiwan)，將 `Personalised for students from` 切為外國國籍（如 `Netherlands`）後截圖 | 看到 `240 Master's degrees in Taiwan (China)` 並截圖，檔名帶日期，例如 `mastersportal-2026-11-30.png` | 不要先發帖攻擊；注意台灣連線預設會隱藏 `(China)` |
-| 2 | 用 [TEMPLATES.md](TEMPLATES.md) 的英文信寄給 Studyportals | 信寄出去，把日期記在本檔下方 | 不要群發、不要用脅迫語氣 |
+| 2 | 用 [TEMPLATES.md](TEMPLATES.md) 的英文信寄給 Studyportals（`info@studyportals.com`） | 信寄出去，把日期記在本檔下方 | 不要群發、不要用脅迫語氣 |
 | 3 | 打開 ISO 公開頁面截圖：[ISO 3166 TW](https://www.iso.org/obp/ui/#iso:code:3166:TW) | 截到短名、代碼 TW、獨立欄 | 不要期待客服能單方改 ISO 標準 |
 
 ## 本週再做

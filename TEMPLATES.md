@@ -4,6 +4,12 @@
 
 ## 1. 給 Mastersportal / Studyportals
 
+收件信箱（官方公開資訊回報信箱，2026-12-01 於 <https://www.mastersportal.com/about-us/> 核對）：
+
+```
+info@studyportals.com
+```
+
 主旨：
 
 ```

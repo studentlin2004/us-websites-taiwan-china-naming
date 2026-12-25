@@ -66,7 +66,7 @@ Please use "Taiwan" in your Taipei Travel Guide
 ```
 Hello,
 
-Your Taipei Travel Guide calls Taiwan "Taiwan (China)" throughout. It even renames Taiwan's official entry form, the Taiwan Arrival Card, as "Taiwan (China) Arrival Card". The attached screenshots were taken on 2026-12-25:
+Your Taipei Travel Guide calls Taiwan "Taiwan (China)" in its introduction, airport description and entry requirements. It even renames Taiwan's official entry form, the Taiwan Arrival Card, as "Taiwan (China) Arrival Card". The attached screenshots were taken on 2026-12-25:
 https://help.cebupacificair.com/article/taipei-travel-guide-taiwan-taoyuan-international-airport-tpe-187498
 
 Your own contact page and International Travel Guide already list it as "Taiwan".

@@ -1,6 +1,6 @@
 # 台灣名稱標註：檢索紀錄與操作清單
 
-更新日期：2026-11-30
+更新日期：2026-12-25
 
 網站程式在 [taiwan-name-watch](https://github.com/studentlin2004/taiwan-name-watch)。給其他 AI 的共同規則在 [AGENTS.md](AGENTS.md)。
 
@@ -9,10 +9,12 @@
 | 檔案 | 用途 |
 |------|------|
 | [ACTION.md](ACTION.md) | 今天做什麼、本週做什麼、勾選清單 |
-| [INVENTORY.md](INVENTORY.md) | 清冊。分「已核實」「文獻記載」「歷史案例」 |
-| [TEMPLATES.md](TEMPLATES.md) | 給 Mastersportal、外交部、航空公司的文本 |
+| [INVENTORY.md](INVENTORY.md) | 清冊。分「已核實」「待複查」「已結案」 |
+| [TEMPLATES.md](TEMPLATES.md) | 給外交部、宿霧太平洋航空、南非申報系統、Mastersportal 等的信 |
 
-目前能直接處理的只有兩條：ISO 3166 的 `Taiwan, Province of China`，以及 Mastersportal 的 `Taiwan (China)`。其他條目要先打開原頁面截圖，再決定要不要寄。
+目前已核實、可以直接處理的有五條：ISO 3166、聯合國 M49、南非旅客申報系統、宿霧太平洋航空、Mastersportal。其他條目要先打開原頁面截圖，再決定要不要寄。
+
+`INVENTORY.md` 與 `TEMPLATES.md` 由網站庫的資料產生，不要手改。
 
 ---
 
@@ -30,7 +32,9 @@ After multiple targeted web searches (including `site:.gov`, `site:.edu`, `site:
 - "Taiwan (China)"
 - Related Chinese terms: "台灣，中國一省", "台灣，中國", "台灣是中國的一省"
 
-**No current US government (.gov), major university (.edu), or prominent US organization websites were found actively referring to Taiwan as "Taiwan, China" or as a province of China in their own voice.**
+**No current public US government (.gov), major university (.edu), or prominent US organization web page was found referring to Taiwan as "Taiwan, China" or as a province of China in its own voice.**
+
+One US government system is under review (TW-10). A receipt from the CBP user-fee system DTOPS, which requires an account and a payment, printed the country line of a Taiwan mailing address as "TAIWAN (PROVINCE OF CHINA)". Taiwan's Ministry of Foreign Affairs replied on 23 July 2026 that it had raised the matter. A redacted copy of the receipt is still to be added.
 
 US official practice consistently uses "Taiwan" (or occasionally "Republic of China (Taiwan)" in historical contexts) and treats Taiwan separately under the Taiwan Relations Act and the US One China Policy.
 
@@ -51,7 +55,7 @@ US official practice consistently uses "Taiwan" (or occasionally "Republic of Ch
 
 ### Noted International / Non-US Sites (widely used by US audiences)
 
-- **Mastersportal.com / Studyportals** (Netherlands-based educational portal): Consistently labels Taiwan as "Taiwan (China)" in rankings, program listings, and location descriptions (e.g., "Taipei, Taiwan (China)"). The site personalizes content for US students. This follows a common international data convention rather than US policy. Re-checked on 2026-11-30; the public search page still uses this label. See [INVENTORY.md](INVENTORY.md).
+- **Mastersportal.com / Studyportals** (Netherlands-based educational portal): Labels Taiwan as "Taiwan (China)" for international visitors, in page titles, listings, and location lines (e.g., "Taipei, Taiwan (China)"), but as "Taiwan" for visitors from Taiwan. This follows a common international data convention rather than US policy. Re-checked from the United States and from Taiwan on 2026-12-25; the difference is still there. See [INVENTORY.md](INVENTORY.md).
 
 ### Current Status (as of late 2026)
 
@@ -61,4 +65,4 @@ This repository documents the search results and policy context. It is not an ex
 
 ---
 
-*Compiled from public web searches and official US government sources (State Department, Congress.gov, USCIS, Taiwan Relations Act). Non-US inventory added 2026-11-30.*
+*Compiled from public web searches and official US government sources (State Department, Congress.gov, USCIS, Taiwan Relations Act). Non-US inventory added 2026-11-30, last updated 2026-12-25.*

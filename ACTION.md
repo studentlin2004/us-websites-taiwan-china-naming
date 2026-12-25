@@ -1,47 +1,38 @@
 # 操作頁（先看這一頁）
 
-更新日期：2026-11-30
+更新日期：2026-12-25
 
-這份清單不是全網爬蟲結果。每一條都分「已核實」和「文獻記載、還要你再複查」。沒有截圖的條目，不要當成已經確認的案件送給外交部。
+最省事的做法：打開 [行動頁](https://pilotroger.com/taiwan-name-watch/act/)，填一次名字，照三個步驟寄出。日期、收件人、附件都備好了，沒填好的地方會標紅、不能寄。
 
-## 今天就做的三件事
+## 先做這三件
 
-| 順序 | 做什麼 | 完成標準 | 不要做 |
+| 順序 | 做什麼 | 怎樣算完成 | 不要做 |
 |------|--------|----------|--------|
-| 1 | 打開 [Mastersportal 台灣頁](https://www.mastersportal.com/search/master/taiwan)，將 `Personalised for students from` 切為外國國籍（如 `Netherlands`）後截圖 | 看到 `240 Master's degrees in Taiwan (China)` 並截圖，檔名帶日期，例如 `mastersportal-2026-11-30.png` | 不要先發帖攻擊；注意台灣連線預設會隱藏 `(China)` |
-| 2 | 用 [TEMPLATES.md](TEMPLATES.md) 的英文信寄給 Studyportals（`info@studyportals.com`） | 信寄出去，把日期記在本檔下方 | 不要群發、不要用脅迫語氣 |
-| 3 | 打開 ISO 公開頁面截圖：[ISO 3166 TW](https://www.iso.org/obp/ui/#iso:code:3166:TW) | 截到短名、代碼 TW、獨立欄 | 不要期待客服能單方改 ISO 標準 |
+| 1 | [通報外交部](https://pilotroger.com/taiwan-name-watch/act/#mofa)：一封信涵蓋五筆已核實的案例，附一個 PDF | 外交部信箱顯示送出成功 | 不要說代表政府；待複查的案例不要一起寄 |
+| 2 | [反映給宿霧太平洋航空](https://pilotroger.com/taiwan-name-watch/act/#cebu-pacific) | 客服聊天或意見表單送出 | 不要寄給菲律賓政府；不要說它全站都這樣寫 |
+| 3 | [寄信給南非申報系統](https://pilotroger.com/taiwan-name-watch/act/#sars) | 信寄出，附上截圖 | 要去南非的人仍然要照規定申報，不要漏填 |
 
-## 本週再做
+有空再做：[Mastersportal](https://pilotroger.com/taiwan-name-watch/act/#mastersportal)。從台灣打開看不出問題，要把 `Personalised for students from` 切成外國國籍。
 
-1. 把截圖與 [INVENTORY.md](INVENTORY.md) 裡標「已核實」的兩條，整理成一封給外交部的說明。範本在 [TEMPLATES.md](TEMPLATES.md)。
-2. 自己設 Google Alerts，關鍵字：
-   - `"Taiwan, China"`
-   - `"Taiwan (China)"`
-   - `"Taiwan, Province of China"`
-3. 航空公司、WHO、越南用語：先按清單裡的連結自己打開複查。沒看到當下頁面還在用，就標成「歷史案例」，不要當成現行案件。
+## 誰才改得了
 
-## 優先順序
+| 對象 | 為什麼重要 | 誰才改得了 |
+|------|--------|----------|
+| ISO 3166、聯合國 M49 | 全球軟體、資料庫照抄 | ISO 3166 維護機構與聯合國；民眾能做的是請外交部持續推動 |
+| 南非旅客申報系統 | 台灣旅客填表就會碰到 | 南非國稅局 |
+| 宿霧太平洋航空 | 每天飛台北 | 該公司；它自己的聯絡頁就寫 Taiwan |
+| Mastersportal | 來台留學的學生直接看到 | Studyportals |
 
-| 優先 | 對象 | 為什麼 | 你能做的 | 誰才改得了 |
-|------|------|--------|----------|------------|
-| 1 | ISO 3166 | 全球軟體、資料庫最常引用 | 截圖，送外交部 | ISO 3166 維護機構，依聯合國名稱來源 |
-| 2 | Mastersportal | 留學平台，學生直接看到 | 寄信要求改為 Taiwan | 網站運營方 Studyportals |
-| 3 | 其他留學／商業網站 | 影響較小，但可以逐案處理 | 發現後截圖、寄信 | 各網站自己 |
-| 4 | 航空公司訂票頁 | 2018 年有過集體壓力，現況不一 | 先自己訂票頁複查 | 各航空公司；外交部與交通部可協助 |
+## 還缺的證據
 
-## 進度（自己勾）
-
-- [ ] Mastersportal 截圖
-- [ ] 寄信給 Mastersportal，日期：
-- [ ] ISO 截圖
-- [ ] 整理給外交部的說明
-- [ ] 設好 Google Alerts
-- [ ] 航空公司：已複查／未複查
+- [ ] TW-08 Amazon Developer：登入後的國家選單截圖
+- [ ] TW-10 美國海關規費系統：收據截圖，遮住個資
+- [ ] TW-04 其他航空公司：逐家打開訂票頁，看到原文才算
+- [ ] ISO 3166：每月人工核對一次（要先同意瀏覽條款，程式不代按）
 
 ## 原則
 
-- 只送你自己看過、截過圖的現行頁面。
-- 「Chinese Taipei」和「Taiwan, China」不是同一件事。前者是奧運、APEC、WTO 等場合的妥協名稱，不要混進這份清單。
-- 中國大陸官方媒體使用「中國台灣」是對方立場，不是第三方誤標。
-- 礼貌、短、附網址與截圖。不要詐稱代表政府。
+- 只送自己看過、有截圖的現行頁面。
+- Chinese Taipei 和 Taiwan, China 不是同一件事，不要混進這份清單。
+- 中國官方媒體使用「中國台灣」是對方立場，不是第三方誤標。
+- 禮貌、短、附網址與截圖。不要假稱代表政府。

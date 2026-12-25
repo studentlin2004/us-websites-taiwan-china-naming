@@ -6,13 +6,13 @@
 
 台灣名稱被標錯的文字清冊。網站程式在
 https://github.com/studentlin2004/taiwan-name-watch
-案例事實以這裡的 `INVENTORY.md` 和網站庫的 `src/data/cases.ts` 為準。改了一邊，要改另一邊。
+案例事實以網站庫的 `src/data/cases.ts` 為準。這裡的 `INVENTORY.md`、`TEMPLATES.md` 由網站庫執行 `npm run export` 產生，不要手改。
 
 ## 檔案
 
 - `ACTION.md`：今天與本週要做的事
-- `INVENTORY.md`：清冊，分已核實、文獻記載、歷史案例
-- `TEMPLATES.md`：給 Mastersportal、外交部、航空公司的信
+- `INVENTORY.md`：清冊，分已核實、待複查、已結案（自動產生）
+- `TEMPLATES.md`：各封信的文字版（自動產生）
 - `README.md`：美國搜尋紀錄與政策說明
 
 ## 不准做的事

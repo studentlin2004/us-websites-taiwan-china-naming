@@ -69,7 +69,7 @@
 | 看到的位置 | 官方客服中心的台北旅遊指南（Taipei Travel Guide）：簡介、機場說明與入境須知都寫 Taiwan (China)，連台灣的入國登記表 Taiwan Arrival Card 也寫成 Taiwan (China) Arrival Card。 |
 | 頁面 | <https://help.cebupacificair.com/article/taipei-travel-guide-taiwan-taoyuan-international-airport-tpe-187498> |
 | 核對 | 2026-12-25（先前只有維基百科的二手記載，這天打開官方頁面核實） |
-| 說明 | 頁面自述每天往返馬尼拉與台北兩班。同一個客服中心裡，聯絡頁和國際旅遊指南都把 Taiwan 單獨列出，和 China 分開，只有台北旅遊指南寫成 Taiwan (China)。既然自己前後不一致，正好請它統一成 Taiwan。 |
+| 說明 | 頁面自述每天往返馬尼拉與台北兩班。同一個客服中心裡，聯絡頁和國際旅遊指南都把 Taiwan 單獨列出，和 China 分開，只有台北旅遊指南寫成 Taiwan (China)；同一頁的出境說明又寫 Chinese Taipei。既然自己前後不一致，正好請它統一成 Taiwan。 |
 | 可以做 | 用「行動」頁的英文信，從官方聯絡頁的客服聊天或意見表單送出，也可以打它的台灣專線 02-2656-3576（平日 8:00 到 17:00）。再附截圖通報外交部。 |
 | 不要做 | 不要寄給菲律賓政府，這是民間公司的頁面。也不要說成它全站都這樣寫，聯絡頁就只寫 Taiwan。 |
 | 存證截圖 | [2026-12-25 台北旅遊指南的簡介與機場說明：Taiwan (China)'s largest and busiest airport](https://pilotroger.com/taiwan-name-watch/evidence/cebu-pacific-1-2026-12-25.png)<br>[2026-12-25 同一頁的入境須知：連入國登記表也寫成 Taiwan (China) Arrival Card](https://pilotroger.com/taiwan-name-watch/evidence/cebu-pacific-2-2026-12-25.png) |
